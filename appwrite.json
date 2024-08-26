@@ -51,7 +51,8 @@
             "entrypoint": "main.go",
             "commands": "",
             "path": "functions/sendMails",
-            "scopes": []
+            "scopes": [],
+            "vars": []
         },
         {
             "$id": "syncCalendar",
@@ -66,7 +67,8 @@
             "entrypoint": "main.go",
             "commands": "",
             "path": "functions/syncCalendar",
-            "scopes": []
+            "scopes": [],
+            "vars": []
         },
         {
             "$id": "syncCalendarScheduler",
@@ -83,7 +85,8 @@
             "entrypoint": "main.go",
             "commands": "",
             "path": "functions/syncCalendarScheduler",
-            "scopes": []
+            "scopes": [],
+            "vars": []
         },
         {
             "$id": "sendMailsScheduler",
@@ -98,7 +101,8 @@
             "entrypoint": "main.go",
             "commands": "",
             "path": "functions/sendMailsScheduler",
-            "scopes": []
+            "scopes": [],
+            "vars": []
         },
         {
             "$id": "api",
@@ -115,7 +119,8 @@
             "logging": true,
             "entrypoint": "main.go",
             "commands": "",
-            "path": "functions/api"
+            "path": "functions/api",
+            "vars": []
         },
         {
             "$id": "nodeSendMailInternal",
@@ -130,7 +135,8 @@
             "logging": true,
             "entrypoint": "src/main.js",
             "commands": "npm install",
-            "path": "functions/nodeSendMailInternal"
+            "path": "functions/nodeSendMailInternal",
+            "vars": []
         },
         {
             "$id": "66a7fd220039407d8be2",

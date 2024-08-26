@@ -136,6 +136,7 @@ func Main(Context openruntimes.Context) openruntimes.Response {
 		usersResponse, err := users.List(users.WithListQueries(queries))
 		if err != nil {
 			Context.Error(err)
+			Context.Error(err.Error())
 			return Context.Res.Text("Error", Context.Res.WithStatusCode(500))
 		}
 
