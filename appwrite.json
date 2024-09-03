@@ -39,7 +39,7 @@
         {
             "$id": "sendMails",
             "name": "sendMails",
-            "runtime": "go-1.22",
+            "runtime": "go-1.23",
             "execute": [
                 "users"
             ],
@@ -57,7 +57,7 @@
         {
             "$id": "syncCalendar",
             "name": "syncCalendar",
-            "runtime": "go-1.22",
+            "runtime": "go-1.23",
             "execute": [],
             "events": [],
             "schedule": "",
@@ -73,7 +73,7 @@
         {
             "$id": "syncCalendarScheduler",
             "name": "syncCalendarScheduler",
-            "runtime": "go-1.22",
+            "runtime": "go-1.23",
             "execute": [
                 "users"
             ],
@@ -91,7 +91,7 @@
         {
             "$id": "sendMailsScheduler",
             "name": "sendMailsScheduler",
-            "runtime": "go-1.22",
+            "runtime": "go-1.23",
             "execute": [],
             "events": [],
             "schedule": "* * * * *",
@@ -107,7 +107,7 @@
         {
             "$id": "api",
             "name": "api",
-            "runtime": "go-1.22",
+            "runtime": "go-1.23",
             "execute": [
                 "users"
             ],
@@ -137,57 +137,6 @@
             "commands": "npm install",
             "path": "functions/nodeSendMailInternal",
             "vars": []
-        },
-        {
-            "$id": "66a7fd220039407d8be2",
-            "execute": [
-                "any"
-            ],
-            "name": "Discord Command Bot",
-            "enabled": true,
-            "logging": true,
-            "runtime": "node-16.0",
-            "scopes": [],
-            "events": [],
-            "schedule": "",
-            "timeout": 15,
-            "entrypoint": "src/main.js",
-            "commands": "npm install && npm run setup",
-            "path": "functions/66a7fd220039407d8be2"
-        },
-        {
-            "$id": "66a7fd93001948b6b990",
-            "execute": [
-                "any"
-            ],
-            "name": "Generate PDF",
-            "enabled": true,
-            "logging": true,
-            "runtime": "node-16.0",
-            "scopes": [],
-            "events": [],
-            "schedule": "",
-            "timeout": 15,
-            "entrypoint": "src/main.js",
-            "commands": "npm install",
-            "path": "functions/66a7fd93001948b6b990"
-        },
-        {
-            "$id": "66bc952a002cea092e21",
-            "execute": [
-                "any"
-            ],
-            "name": "Starter function",
-            "enabled": true,
-            "logging": true,
-            "runtime": "node-16.0",
-            "scopes": [],
-            "events": [],
-            "schedule": "",
-            "timeout": 15,
-            "entrypoint": "src/main.js",
-            "commands": "npm install",
-            "path": "functions/66bc952a002cea092e21"
         }
     ],
     "databases": [

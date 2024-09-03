@@ -455,7 +455,7 @@ func Main(Context openruntimes.Context) openruntimes.Response {
 				<mj-wrapper padding="32px 10px">
 					<mj-section padding="16px 0px 16px 0px">
 						<mj-column>
-							<mj-image href="https://mailmemo.site/" alt="MailMemo logo" width="102px" height="24px" src="https://v16.appwrite.org/v1/storage/buckets/email-assets/files/668fb2360028063b4385/view?project=mail-memo" />
+							<mj-image href="https://mailmemo.site/" alt="MailMemo logo" width="102px" height="24px" src="https://cloud.appwrite.io/v1/storage/buckets/email-assets/files/668fb2360028063b4385/view?project=mail-memo" />
 						</mj-column>
 					</mj-section>
 					<mj-section padding="0px">

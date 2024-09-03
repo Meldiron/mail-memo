@@ -1,5 +1,4 @@
-import FormData from 'form-data';
-import Mailgun from 'mailgun.js';
+import { Resend } from 'resend';
 import mjml2html from 'mjml';
 import { Client, Users } from 'node-appwrite';
 
@@ -25,23 +24,15 @@ export default async ({ req, res, log }) => {
     validationLevel: 'skip'
   });
 
-  const mailgun = new Mailgun(FormData);
-  const mg = mailgun.client({
-    url: 'https://api.eu.mailgun.net', // To use EU domains
-    username: 'api',
-    key: process.env.MAILGUN_API_KEY
+  const resend = new Resend(process.env.RESEND_ID);
+  const response = await resend.emails.send({
+    from: 'Mail Memo <noreply@resend.mail-memo.almostapps.eu>',
+    to: [userEmail],
+    subject: json.subject,
+    html: htmlOutput.html,
   });
 
-  const data = {
-    from: "noreply@mg.almostapps.eu",
-    to: userEmail,
-    subject: json.subject,
-    html: htmlOutput.html
-  };
-
-  const response = await mg.messages.create("mg.almostapps.eu", data);
-
-  log(response.id);
+  log(response);
 
   return res.send("OK");
 };
