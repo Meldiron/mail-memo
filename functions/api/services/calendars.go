@@ -53,12 +53,12 @@ func CreateCalendar(Context openruntimes.Context, client c.Client) openruntimes.
 	parseErr := c.Parse()
 	if parseErr != nil {
 		Context.Error(parseErr)
-		return Context.Res.Text("URL is not a valid calendar", Context.Res.WithStatusCode(400))
+		return Context.Res.Text("Calendar URL could not be loaded", Context.Res.WithStatusCode(400))
 	}
 
 	if len(c.Events) == 0 {
 		Context.Error("No events found")
-		return Context.Res.Text("URL is not a valid calendar", Context.Res.WithStatusCode(400))
+		return Context.Res.Text("Calendar URL is empty. Please add evets", Context.Res.WithStatusCode(400))
 	}
 
 	// Ensure it's user-executed
