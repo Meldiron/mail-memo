@@ -455,7 +455,7 @@ func Main(Context openruntimes.Context) openruntimes.Response {
 				<mj-wrapper padding="32px 10px">
 					<mj-section padding="16px 0px 16px 0px">
 						<mj-column>
-							<mj-image href="https://mailmemo.site/" alt="MailMemo logo" width="102px" height="24px" src="https://cloud.appwrite.io/v1/storage/buckets/email-assets/files/668fb2360028063b4385/view?project=mail-memo" />
+							<mj-image href="https://mailmemo.almostapps.eu/" alt="MailMemo logo" width="102px" height="24px" src="https://cloud.appwrite.io/v1/storage/buckets/email-assets/files/668fb2360028063b4385/view?project=mail-memo" />
 						</mj-column>
 					</mj-section>
 					<mj-section padding="0px">
@@ -496,11 +496,11 @@ func Main(Context openruntimes.Context) openruntimes.Response {
 					<mj-section padding-bottom="16px">
 						<mj-column>
 							<mj-text align="center" font-weight="300" font-size="14px" color="#C3C3C6" align="center" padding="0px">
-								<a href="https://app.mailmemo.site/dashboard" style="color: #C3C3C6; text-decoration: underline;">View in browser</a>
+								<a href="https://mailmemo.almostapps.eu/dashboard" style="color: #C3C3C6; text-decoration: underline;">View in browser</a>
 								<span style="color: #303031;">&nbsp;•&nbsp;</span>
-								<a href="https://app.mailmemo.site/dashboard/settings" style="color: #C3C3C6; text-decoration: underline;">Email Preferences</a>
+								<a href="https://mailmemo.almostapps.eu/dashboard/settings" style="color: #C3C3C6; text-decoration: underline;">Email Preferences</a>
 								<span style="color: #303031;">&nbsp;•&nbsp;</span>
-								<a href="https://app.mailmemo.site/unsubscribe?email=` + userEmail + `" style="color: #C3C3C6; text-decoration: underline;">Unsubscribe</a>
+								<a href="https://mailmemo.almostapps.eu/unsubscribe?email=` + userEmail + `" style="color: #C3C3C6; text-decoration: underline;">Unsubscribe</a>
 							</mj-text>
 						</mj-column>
 					</mj-section>
